@@ -23,3 +23,10 @@
 - [행사 일정](https://ssafynity.github.io/events/upcoming/)에서 행사를 확인하고 상세 페이지의 참여 방법을 따릅니다.
 - 로컬 구현에서는 발표자 접수가 있는 행사의 신청 버튼을 발표자·참여자용으로 구분합니다. 링크가 준비되지 않은 참여자 버튼은 비활성화됩니다. 아직 배포 전입니다.
 - [운영진 지원](https://ssafynity.github.io/operator/apply/)에서 지원 안내를 확인할 수 있습니다.
+
+## 패밀리 사이트
+
+- 푸터의 ‘패밀리 사이트’를 누르면 [싸피엔스](https://ssafyens.ssafy.com) 링크가 표시되며, 선택하면 새 탭에서 열립니다.
+- 목록은 버튼 위에 표시되며, 버튼을 다시 누르거나 목록 바깥을 누르면 닫힙니다. 키보드에서는 Esc로 닫을 수 있습니다.
+
+관련 구현 이슈: https://github.com/SSAFYnity/ssafynity.github.io/issues/36
