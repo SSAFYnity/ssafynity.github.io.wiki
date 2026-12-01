@@ -24,6 +24,12 @@
 - 로컬 구현에서는 발표자 접수가 있는 행사의 신청 버튼을 발표자·참여자용으로 구분합니다. 링크가 준비되지 않은 참여자 버튼은 비활성화됩니다. 아직 배포 전입니다.
 - [운영진 지원](https://ssafynity.github.io/operator/apply/)에서 지원 안내를 확인할 수 있습니다.
 
+## 블로그 최신 글
+
+- [공식 홈페이지](https://ssafynity.github.io/)의 최근 행사 아래에 블로그에서 발행일이 가장 최근인 글 한 건을 표시합니다. 제목을 누르면 글 상세로 이동합니다.
+
+관련 구현 이슈는 https://github.com/SSAFYnity/ssafynity.github.io/issues/39 에서 확인할 수 있습니다.
+
 ## 패밀리 사이트
 
 - 푸터의 ‘패밀리 사이트’를 누르면 [싸피엔스](https://ssafyens.ssafy.com) 링크가 표시되며, 선택하면 새 탭에서 열립니다.
